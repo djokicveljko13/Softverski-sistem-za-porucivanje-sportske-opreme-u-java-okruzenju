@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/porudzbina/SODeletePorudzbina.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/porudzbina/SOUpdatePorudzbina.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/klijent/SOGetAllKlijent.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/roba/SOAddRoba.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/login/SOLogin.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/forms/KonfiguracijaBaze.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/thread/ThreadServer.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/stavka_porudzbine/SOGetAllStavkaPorudzbine.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/AbstractSO.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/db/DBBroker.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/roba/SOGetAllRoba.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/porudzbina/SOAddPorudzbina.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/klijent/SODeleteKlijent.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/forms/ServerForm.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/controller/ServerController.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/klijent/SOUpdateKlijent.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/roba/SODeleteRoba.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/forms/Proba.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/thread/ThreadClient.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/porudzbina/SOGetAllPorudzbina.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/roba/SOUpdateRoba.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/dbconfig.properties</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/mesto/SOGetAllMesto.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/SportkaOpremaServer/src/so/klijent/SOAddKlijent.java</file>
+        </group>
+    </open-files>
+</project-private>
